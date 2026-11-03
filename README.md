@@ -8,6 +8,11 @@ are intentionally excluded.
 
 Current version: **4.5.9** (from `pyproject.toml`).
 
+**Code base (this repo):** https://github.com/internetarchive/iari
+
+**Current Deployed Staging version:** https://iabot-api.archive.org/services/context/iari-stage 
+(see [**Staging deployment** section](#staging-deployment))
+
 ---
 
 ## Contents
